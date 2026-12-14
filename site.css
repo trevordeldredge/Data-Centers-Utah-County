@@ -119,3 +119,14 @@ h1,h2{font-weight:600}
 .basics-support-stat b{color:var(--text)}
 .basics-survey-foot{font-size:11px;line-height:1.5;color:#65788a;margin:14px 0 0}
 @media(max-width:700px){.basics-explainer,.basics-survey-layout{grid-template-columns:1fr}.basics-process{grid-template-columns:1fr}.basics-survey{padding:17px}.basics-survey-heading{display:block}.basics-survey-heading p{margin-top:6px}.basics-survey-heading h2{font-size:28px}.basics-support-stack{grid-template-rows:auto auto}.basics-definition-card,.basics-why-panel{padding:21px}}
+
+/* Expandable ordinance details */
+.ordinance-cards .requirement-summary{font-size:13px;line-height:1.45;color:#40566a;margin:0}
+.ordinance-more{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.ordinance-more summary{cursor:pointer;list-style:none;color:var(--primary);font-size:12px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ordinance-more summary::-webkit-details-marker{display:none}
+.ordinance-more summary:after{content:"+";font-size:18px;line-height:1;color:var(--secondary)}
+.ordinance-more[open] summary:after{content:"−"}
+.ordinance-detail{padding-top:8px}
+.ordinance-detail p{font-size:12px;line-height:1.5;color:#526579;margin:0 0 8px}
+.ordinance-detail p:last-child{margin-bottom:0}
