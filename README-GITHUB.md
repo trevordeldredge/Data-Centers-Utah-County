@@ -1,6 +1,6 @@
 # Utah County Data Center Guide
 
-This is a seven-page static website. Keep the HTML pages, `site.css`, `map.js`, and `site.js` together in the root of the GitHub Pages repository so the relative page links, map, and mobile menu work. Keep the `documents` folder beside them; it contains the embedded proposal PDF.
+This is a seven-page static website. Keep the HTML pages, `site.css`, `map.js`, and `site.js` together in the root of the GitHub Pages repository so the relative page links, map, and mobile menu work. Keep the `documents` folder beside them; it contains the adopted ordinance PDF linked from the County Ordinance page.
 
 ## Pages
 
@@ -23,4 +23,4 @@ On narrow screens the navigation collapses into a Menu button. Page columns and 
 
 ## Current revision scope
 
-The County Ordinance page summarizes the adopted requirements and embeds the supplied Exhibit A proposal PDF. Upload the `documents` folder with the site so the embedded PDF and its direct link work on GitHub Pages.
+The County Ordinance page summarizes the adopted requirements and links to the full adopted ordinance PDF. Upload the `documents` folder with the site so the ordinance PDF link works on GitHub Pages.
