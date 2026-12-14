@@ -1,22 +1,26 @@
 # Utah County Data Center Guide
 
-This is an eight-page static website. Keep every file in this folder together in the root of the GitHub Pages repository so the relative page links, map script, and stylesheet work.
+This is a seven-page static website. Keep the HTML pages, `site.css`, `map.js`, and `site.js` together in the root of the GitHub Pages repository so the relative page links, map, and mobile menu work.
+
+## Pages
+
+Home, Map, Basics, County Ordinance, Costs & Benefits, Smart Design, and Sources.
 
 ## Put the site on GitHub Pages
 
 1. Download and unzip this package.
-2. Open your GitHub repository. If you already have the site there, replace the old site files with the files in this folder.
-3. Choose **Add file → Upload files** and upload all eight `.html` files, `site.css`, `map.js`, `site.js`, and this README. Keep them at the repository root, beside `index.html`.
-4. Commit the uploaded files to your main branch.
-5. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. If Pages is already set up, the new commit should trigger an update automatically.
-6. Open the Pages URL shown in Settings → Pages after GitHub finishes deploying.
+2. Open your GitHub repository. If the earlier version is there, upload these files into the repository root beside `index.html` and allow the same-named files to be replaced.
+3. Upload the seven `.html` files, `site.css`, `map.js`, and `site.js`. Do not upload the ZIP itself or place the files inside an extra folder.
+4. If your repository still contains the old `proposal.html`, delete it: open that file on GitHub, open the top-right menu, choose **Delete file**, then commit the deletion. Uploading the new package does not automatically delete a file it leaves out.
+5. Optionally upload this README. Your existing `README.md` can stay; it does not affect the website.
+6. Commit the changes to your main branch. If GitHub Pages is not set up, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, and save.
 
-The landing page is `index.html`. Its links use relative paths, so the site can also be opened locally by opening that file in a browser.
+The landing page is `index.html`. The links use relative paths, so it can also be opened locally in a browser.
 
 ## Phone layout
 
-On narrow screens the navigation becomes a Menu button. Page columns and cards stack vertically. The map information panel appears below the map, and the legend becomes a single column. The project list remains available as large tap targets if selecting map markers is awkward on a small screen.
+On narrow screens the navigation collapses into a Menu button. Page columns and cards stack vertically. The map information panel appears below the map, the legend becomes a single column, and the project list remains available as tap targets.
 
 ## Current revision scope
 
-This revision sets the eight page headings and navigation order. The new County Ordinance page links to the adopted ordinance and is ready for its content revision. The County Proposal page now identifies its content as the earlier draft. The other page copy is retained for the section-by-section revision.
+This revision sets the seven requested page headings and navigation order. The County Ordinance page links to the adopted county text and is ready for its content revision. Other section copy is retained for the section-by-section updates.
