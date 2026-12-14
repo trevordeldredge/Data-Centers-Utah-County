@@ -130,3 +130,19 @@ h1,h2{font-weight:600}
 .ordinance-detail{padding-top:8px}
 .ordinance-detail p{font-size:12px;line-height:1.5;color:#526579;margin:0 0 8px}
 .ordinance-detail p:last-child{margin-bottom:0}
+
+/* Smart Design: readable project questions */
+.design-questions{margin-top:22px;padding:26px;background:#edf3f7;border:1px solid #dce6ed;border-radius:21px}
+.design-questions-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.design-questions-head .subhead{margin:0}
+.design-questions-head p{font-size:13px;color:#607184;margin:0;max-width:300px}
+.design-question-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.design-question-card{min-height:155px;padding:21px;background:#fff;border:1px solid #dbe4eb;border-radius:16px;box-shadow:0 8px 22px #153b5e0a;display:flex;flex-direction:column;justify-content:space-between}
+.design-question-card:nth-child(2){border-top:4px solid var(--secondary)}
+.design-question-card:nth-child(3){border-top:4px solid var(--accent)}
+.design-question-card:nth-child(4){border-top:4px solid #8aa7bb}
+.design-question-top{display:flex;align-items:center;gap:10px}
+.design-question-number{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--pale-blue);color:var(--primary);font-size:12px;font-weight:800}
+.design-question-topic{color:#607184;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.design-question-card h3{font:600 17px/1.4 'Manrope','Inter',system-ui,sans-serif;letter-spacing:normal;color:var(--primary);margin:18px 0 0;max-width:530px}
+@media(max-width:700px){.design-questions{padding:17px}.design-questions-head{display:block}.design-questions-head p{margin-top:6px}.design-question-grid{grid-template-columns:1fr}.design-question-card{min-height:135px}}
