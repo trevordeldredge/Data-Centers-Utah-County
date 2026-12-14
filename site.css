@@ -29,3 +29,22 @@
  .nav-links a,.nav-links .nav-map{display:block;width:100%;padding:12px 14px;border-radius:9px;background:transparent;color:#40576c;font-size:15px;text-align:left}
  .nav-links a:hover,.nav-links a[aria-current="page"],.nav-links .nav-map[aria-current="page"]{background:var(--pale-blue);color:var(--primary)}
 }
+
+/* County ordinance overview */
+.ordinance-cards .proposal-card p,.ordinance-cards .proposal-card li{font-size:13px;line-height:1.5}
+.ordinance-cards .proposal-card h3{font-size:16px}
+.ordinance-tax{display:grid;grid-template-columns:1.3fr .7fr;gap:14px;margin-top:14px}
+.ordinance-tax-main,.ordinance-tax-side{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}
+.ordinance-tax-main{border-top:5px solid var(--green)}
+.ordinance-tax-side{border-top:5px solid var(--blue)}
+.ordinance-tax h3{color:var(--primary);font-size:20px;margin:4px 0 8px}
+.ordinance-tax p{font-size:13px;line-height:1.5;color:#4f6275}
+.ordinance-tax .tax-caveat{border-top:1px solid var(--line);padding-top:10px;color:#65778a;font-size:12px}
+@media(max-width:700px){.ordinance-tax{grid-template-columns:1fr}}
+
+/* Embedded proposal PDF */
+.ordinance-pdf-section{margin-top:36px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}
+.ordinance-pdf-section .intro{margin-bottom:12px}
+.pdf-download{margin:0 0 15px;font-size:14px;font-weight:800}
+.ordinance-pdf-viewer{display:block;width:100%;height:760px;border:1px solid var(--line);border-radius:10px;background:#f1f5f8}
+@media(max-width:700px){.ordinance-pdf-section{padding:15px}.ordinance-pdf-viewer{height:65vh;min-height:460px}}
