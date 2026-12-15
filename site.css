@@ -146,3 +146,5 @@ h1,h2{font-weight:600}
 .design-question-topic{color:#607184;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .design-question-card h3{font:600 17px/1.4 'Manrope','Inter',system-ui,sans-serif;letter-spacing:normal;color:var(--primary);margin:18px 0 0;max-width:530px}
 @media(max-width:700px){.design-questions{padding:17px}.design-questions-head{display:block}.design-questions-head p{margin-top:6px}.design-question-grid{grid-template-columns:1fr}.design-question-card{min-height:135px}}
+
+.map-intro{font-size:19px;line-height:1.4;max-width:760px}.home-question{min-height:112px;justify-content:center}.home-question h3{margin:0}.home-map-callout{padding:20px}.home-map-callout h2{margin:0}
