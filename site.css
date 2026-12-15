@@ -260,14 +260,14 @@ h1,h2{font-weight:600}
 .design-list details.design-disclosure{display:block;width:100%;min-width:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 4px 14px #0f4c8108}
 .design-list details.design-disclosure:nth-child(2){background:#fbfcfd}
 .design-list details.design-disclosure:nth-child(3){background:#fbfdfb}
-.design-disclosure-summary{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;column-gap:13px;row-gap:3px;width:100%;box-sizing:border-box;padding:15px;cursor:pointer;list-style:none}
+.design-disclosure-summary{display:grid;grid-template-columns:40px minmax(0,1fr) 20px;grid-template-rows:auto;align-items:center;column-gap:13px;row-gap:0;width:100%;box-sizing:border-box;padding:15px;cursor:pointer;list-style:none}
 .design-disclosure-summary::-webkit-details-marker{display:none}
 .design-disclosure-summary::marker{content:""}
 .design-disclosure-summary .design-icon{grid-column:1;grid-row:1;}
 .design-disclosure-title{grid-column:2;grid-row:1;min-width:0;color:var(--primary);font-size:15px;font-weight:800;line-height:1.35}
-.design-disclosure-summary::after{content:"⌄";grid-column:2;grid-row:2;justify-self:start;padding-left:2px;color:var(--secondary);font-size:18px;line-height:1}
-.design-disclosure[open] .design-disclosure-summary::after{content:"⌃"}
+.design-disclosure-summary::after{content:"+";grid-column:3;grid-row:1;justify-self:center;color:var(--secondary);font-size:20px;line-height:1}
+.design-disclosure[open] .design-disclosure-summary::after{content:"−"}
 .design-disclosure-body{padding:0 16px 16px 68px}
 .design-disclosure-body p{margin:0;color:#526579;font-size:12px;line-height:1.5}
 .design-disclosure-summary:focus-visible{outline:2px solid var(--secondary);outline-offset:-3px}
-@media(max-width:700px){.design-disclosure-summary{grid-template-columns:36px minmax(0,1fr);padding:14px;column-gap:11px}.design-disclosure-body{padding:0 14px 14px 61px}}
+@media(max-width:700px){.design-disclosure-summary{grid-template-columns:36px minmax(0,1fr) 20px;padding:14px;column-gap:11px}.design-disclosure-body{padding:0 14px 14px 61px}}
