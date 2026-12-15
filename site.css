@@ -235,3 +235,39 @@ h1,h2{font-weight:600}
 .design-question-topic{color:#607184;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .design-question-row h3{margin:0;color:var(--primary);font-size:15px;line-height:1.4}
 @media(max-width:700px){.design-disclosure-summary{grid-template-columns:40px minmax(0,1fr) 20px;padding:13px;gap:10px}.design-disclosure-body{padding:0 13px 14px 63px}.design-question-row{grid-template-columns:1fr;gap:8px;padding:13px}.design-question-label{gap:8px}}
+
+/* Final visual pass: calm blue-green county palette and a clear two-column requirement list. */
+.ordinance-page .page-hero{background:linear-gradient(115deg,#e5eff7 0%,#edf5f2 58%,#f5f7fa 100%)}
+.ordinance-page .page-content{background:#f2f6f9}
+.ordinance-page .subhead{padding:0 0 9px;background:transparent;border:0;border-bottom:2px solid #d4e1e9;border-radius:0;font-size:27px}
+.ordinance-page .ordinance-cards:not(.law-grid){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card,.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(n){grid-column:auto;padding:19px 20px;background:#fff;border:1px solid #d9e3ea;border-left:5px solid #789bb3;border-radius:13px;box-shadow:0 4px 12px #0f4c8108}
+.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(2n){border-left-color:#7fa892}
+.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card h3{color:#174f78}
+.ordinance-page .ordinance-cards:not(.law-grid) .ordinance-more{border-top-color:#d9e3ea}
+.ordinance-page .ordinance-tax{grid-template-columns:1fr 1fr;gap:14px}
+.ordinance-page .ordinance-tax-main,.ordinance-page .ordinance-tax-side{background:#fff;border:1px solid #d9e3ea;border-left:5px solid #789bb3;border-top:1px solid #d9e3ea;border-radius:13px;box-shadow:0 4px 12px #0f4c8108}
+.ordinance-page .ordinance-tax-side{border-left-color:#7fa892}
+.ordinance-page .law-grid .proposal-card{background:#fff;border:1px solid #d9e3ea;border-left:5px solid #789bb3;border-radius:13px;box-shadow:0 4px 12px #0f4c8108}
+.ordinance-page .law-grid .proposal-card:nth-child(2){background:#fff;border-left-color:#7fa892}
+.ordinance-page .law-grid .proposal-card:nth-child(3){background:#fff;border-left-color:#91a7b5}
+.ordinance-page .ordinance-pdf-section{background:#fff;border-color:#d9e3ea;box-shadow:0 4px 12px #0f4c8108}
+.ordinance-page .ordinance-scope{background:#fff;border-color:#d9e3ea}
+@media(max-width:700px){.ordinance-page .ordinance-cards:not(.law-grid),.ordinance-page .ordinance-tax{grid-template-columns:1fr}}
+/* Keep the two Basics survey statements prominent. */
+.basics-support-stat p{font-size:16px;font-weight:700;line-height:1.35;color:#334b5f}
+/* Smart Design: inline symbol and heading, with the disclosure arrow below the heading. */
+.design-list details.design-disclosure{display:block;width:100%;min-width:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 4px 14px #0f4c8108}
+.design-list details.design-disclosure:nth-child(2){background:#fbfcfd}
+.design-list details.design-disclosure:nth-child(3){background:#fbfdfb}
+.design-disclosure-summary{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;column-gap:13px;row-gap:3px;width:100%;box-sizing:border-box;padding:15px;cursor:pointer;list-style:none}
+.design-disclosure-summary::-webkit-details-marker{display:none}
+.design-disclosure-summary::marker{content:""}
+.design-disclosure-summary .design-icon{grid-column:1;grid-row:1;}
+.design-disclosure-title{grid-column:2;grid-row:1;min-width:0;color:var(--primary);font-size:15px;font-weight:800;line-height:1.35}
+.design-disclosure-summary::after{content:"⌄";grid-column:2;grid-row:2;justify-self:start;padding-left:2px;color:var(--secondary);font-size:18px;line-height:1}
+.design-disclosure[open] .design-disclosure-summary::after{content:"⌃"}
+.design-disclosure-body{padding:0 16px 16px 68px}
+.design-disclosure-body p{margin:0;color:#526579;font-size:12px;line-height:1.5}
+.design-disclosure-summary:focus-visible{outline:2px solid var(--secondary);outline-offset:-3px}
+@media(max-width:700px){.design-disclosure-summary{grid-template-columns:36px minmax(0,1fr);padding:14px;column-gap:11px}.design-disclosure-body{padding:0 14px 14px 61px}}
