@@ -171,3 +171,12 @@ h1,h2{font-weight:600}
 .ordinance-page .law-grid .proposal-card:nth-child(3){background:#edf3f8;border-top-color:#7393ad}
 @media(max-width:900px){.ordinance-page .ordinance-cards:not(.law-grid){grid-template-columns:repeat(2,minmax(0,1fr))}.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(1),.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(2){grid-column:span 2}.ordinance-page .ordinance-tax{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.ordinance-page .ordinance-cards:not(.law-grid){grid-template-columns:1fr}.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card,.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(1),.ordinance-page .ordinance-cards:not(.law-grid) .proposal-card:nth-child(2){grid-column:span 1}.ordinance-page .ordinance-tax{grid-template-columns:1fr}}
+
+/* Costs and benefits disclosures retain the existing two-panel palette. */
+.impact-item{padding:0}
+.impact-item summary{position:relative;display:block;cursor:pointer;list-style:none;padding:12px 28px 12px 0;font-size:14px;font-weight:800;color:#24445f}
+.impact-item summary::-webkit-details-marker{display:none}
+.impact-item summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:19px;font-weight:500;color:var(--secondary)}
+.impact-item[open] summary::after{content:"−"}
+.impact-item p{padding:0 0 12px}
+.impact-item summary:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:4px}
